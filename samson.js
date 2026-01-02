@@ -98,8 +98,8 @@ function downloadPDF() {
     const btn = document.getElementById('pdf-btn');
     btn.classList.add('d-none');
 
-    // Use a moderate scale for better resolution without inflating file size
-    html2canvas(element, { scale: 2 }).then(canvas => {
+    // Use a higher scale for better resolution and readability
+    html2canvas(element, { scale: 3 }).then(canvas => {
         const imgWidth = 8.5; // PDF width in inches (A4 or Letter size)
         const imgHeight = (canvas.height / canvas.width) * imgWidth;
 
