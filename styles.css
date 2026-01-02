@@ -1,0 +1,36 @@
+body, h1, h2, th, td {
+  font-family: verdana, sans-serif;
+}
+
+.container {
+    width: 8.5in; /* Set the container width to 8.5 inches */
+    margin: 0 auto; /* Center the container */
+    padding: 0; /* Remove padding */
+}
+
+.table {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    background-color: white;
+}
+
+.table th, .table td {
+    padding: 1rem; /* Increase padding */
+    vertical-align: top;
+    border-top: 1px solid #dee2e6;
+}
+
+/* If you need to adjust the font size for better readability in PDF */
+.table th, .table td {
+    font-size: 1.2rem;
+}
+
+.table {
+    width: 100%; /* Make the table fill the container */
+    max-width: none; /* Override Bootstrap's max-width */
+}
+
+.table th, .table td {
+    padding: 0.5rem; /* Adjust padding as needed, but keep it minimal */
+}
